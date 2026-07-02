@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "FitFlow Pro — Debug",
+            "request": "launch",
+            "mainClass": "com.sms.Main",
+            "projectName": "Student Managment System",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "type": "java",
+            "name": "FitFlow Pro — Run (compiled)",
+            "request": "launch",
+            "mainClass": "com.sms.Main",
+            "classPaths": [
+                "${workspaceFolder}/out",
+                "${workspaceFolder}/lib/sqlite-jdbc-3.39.3.0.jar"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "FitFlow: Build"
+        }
+    ]
+}

@@ -1,0 +1,4 @@
+Place mysql-connector-java.jar (version 8.x) here.
+
+Download from: https://dev.mysql.com/downloads/connector/j/
+Choose "Platform Independent" and extract the JAR file.

@@ -1,0 +1,26 @@
+# Compiled output
+out/
+*.class
+SMS.jar
+
+# Local SQLite database (runtime data)
+fitflow.db
+fitflow.db-journal
+fitflow.db-wal
+fitflow.db-shm
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

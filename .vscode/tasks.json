@@ -1,0 +1,79 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "FitFlow: Build",
+            "type": "shell",
+            "command": "javac",
+            "args": [
+                "-cp",
+                "lib\\sqlite-jdbc-3.39.3.0.jar",
+                "-d",
+                "out",
+                "-sourcepath",
+                "src",
+                "src\\com\\sms\\Main.java"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$javac"
+            ],
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FitFlow: Run",
+            "type": "shell",
+            "command": "java",
+            "args": [
+                "-cp",
+                "out;lib\\sqlite-jdbc-3.39.3.0.jar",
+                "com.sms.Main"
+            ],
+            "dependsOn": [
+                "FitFlow: Build"
+            ],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            }
+        },
+        {
+            "label": "FitFlow: Package JAR",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "build.bat"
+            ],
+            "dependsOn": [
+                "FitFlow: Build"
+            ],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FitFlow: Clean",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Remove-Item -Recurse -Force out\\* -ErrorAction SilentlyContinue; Remove-Item SMS.jar -ErrorAction SilentlyContinue"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

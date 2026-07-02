@@ -1,0 +1,18 @@
+{
+    "recommendations": [
+        "vscjava.vscode-java-pack",
+        "vscjava.vscode-java-debug",
+        "vscjava.vscode-java-test",
+        "vscjava.vscode-maven",
+        "redhat.java",
+        "vscjava.vscode-java-dependency",
+        "usernamehw.errorlens",
+        "sonarsource.sonarlint-vscode",
+        "eamodio.gitlens",
+        "dbaeumer.vscode-eslint",
+        "formulahendry.code-runner"
+    ],
+    "unwantedRecommendations": [
+        "ms-vscode.vscode-typescript-next"
+    ]
+}
